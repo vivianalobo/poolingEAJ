@@ -2,7 +2,7 @@
 Bayesian Mortality Pooling Model
 
 Authors
-Luiz F. V. de Figueiredo<sup>2</sup>, Viviana G. R. Lobo<sup>1,2</sup>, Mariane B. Alves<sup>1,2</sup>, and Thais C. O. Fonseca<sup>1,2</sup>
+Luiz F. V. de Figueiredo<sup>1</sup>, Viviana G. R. Lobo<sup>1,2</sup>, Mariane B. Alves<sup>1,2</sup>, and Thais C. O. Fonseca<sup>1,2</sup>
 1. Department of Statistical Methods, Institute of Mathematics, Federal University of Rio de Janeiro (UFRJ), Brazil
 2. Applied Mathematics Laboratory, Institute of Mathematics, Federal University of Rio de Janeiro (UFRJ), Brazil
 
