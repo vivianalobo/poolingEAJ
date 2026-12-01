@@ -5,7 +5,7 @@ Authors
 Luiz F. V. de Figueiredo<sup>2</sup>, Viviana G. R. Lobo<sup>1,2</sup>, Mariane B. Alves<sup>1,2</sup>, and Thais C. O. Fonseca<sup>1,2</sup>
 1. Department of Statistical Methods, Institute of Mathematics, Federal University of Rio de Janeiro (UFRJ), Brazil
 2. Applied Mathematics Laboratory, Institute of Mathematics, Federal University of Rio de Janeiro (UFRJ), Brazil
-Corresponding author — Mariane B. Alves, Department of Statistical Methods, Institute of Mathematics, Federal University of Rio de Janeiro, Av. Athos da Silveira Ramos, Centro de Tecnologia, Bloco C, CEP 21941-909, Brazil. mariane@im.ufrj.br
+
 Applications
 Application	Coverage	Entry point
 Amazonas, Brazil	2022–2024, by sex and age group	Amazonas/section4-amazonas.R
